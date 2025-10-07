@@ -1,0 +1,17 @@
+[workspace]
+resolver = "3"
+package.edition = "2024"
+members = ["burn-huggingface-parquet", "cifar10"]
+
+[workspace.dependencies]
+burn = { version = "~0.18", features = [
+    "std",
+    "tui",
+    "train",
+    "metrics",
+    "sqlite",
+    "dataset",
+    "vision",
+    "wgpu",
+    "fusion",
+], default-features = false }

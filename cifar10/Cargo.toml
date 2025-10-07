@@ -1,0 +1,17 @@
+[package]
+name = "cifar10"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+burn.workspace = true
+burn-common = { version = "0.18.0", features = ["network"] }
+dirs = "6.0.0"
+flate2 = "1.1.2"
+serde = { version = "1.0.218", features = [
+    "derive",
+    "alloc",
+    "std",
+    "derive",
+], default-features = false }
+tar = "0.4.44"

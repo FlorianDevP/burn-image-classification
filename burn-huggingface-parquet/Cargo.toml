@@ -1,0 +1,29 @@
+[package]
+name = "burn-huggingface-parquet"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+tokio = { version = "1.47.1", features = ["rt", "fs", "macros"] }
+hf-hub = { version = "0.4.3", default-features = false, features = [
+    "tokio",
+    "rustls-tls",
+] }
+indicatif = { version = "0.17.5", features = ["tokio"] }
+futures = { version = "0.3.31", default-features = false, features = ["std"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0.145"
+glob-match = "0.2.1"
+globset = { version = "0.4.16", default-features = false, features = ["serde"] }
+format_serde_error = { version = "0.3.0", default-features = false, features = [
+    "serde_json",
+    "graphemes_support",
+] }
+textwrap = { version = "0.16.2", default-features = false, features = [
+    "unicode-linebreak",
+    "unicode-width",
+    "terminal_size",
+] }
+sophia = { version = "0.9.0", features = ["jsonld"] }
+eyre = "0.6.12"
+itertools = "0.14.0"
